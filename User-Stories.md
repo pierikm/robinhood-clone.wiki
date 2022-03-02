@@ -44,6 +44,12 @@
   * When I'm on the '/' page
     * So that I can see the stocks I own, the value of my assets, the buying power I have, and the watchlists I own
 
+### Update Dashboard + Portfolio
+
+* As a logged in user I want to be able to add money to my buying power
+  * Anywhere I can view the portfolio or dashboard
+    * So that I can increase my buying power and buy more stonks
+
 ## Watchlist
 
 ### Create Watchlist
