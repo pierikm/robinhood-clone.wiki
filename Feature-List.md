@@ -5,6 +5,7 @@
 # 1. Dashboard + Portfolio
 * Logged-in User has the ability to view their dashboard
 * Logged-in User can see how much they invested and their current buying power
+* Logged-in User can add funds to their account to increase buying power
 
 # 2. Stocks
 * Logged-in User has the ability to view stock details
