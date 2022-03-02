@@ -1,4 +1,4 @@
 Welcome to the robinhood-clone wiki!
 
-# [Feature List](./Feature-List)
-# [User Stories](./User-Stories)
+# [Feature List](https://github.com/pierikm/robinhood-clone/wiki/Feature-List)
+# [User Stories](https://github.com/pierikm/robinhood-clone/wiki/User-Stories)
