@@ -1,0 +1,22 @@
+# 0. User Authentication
+* User has ability to sign up.
+* User has the ability to Log In.
+
+# 1. Dashboard + Portfolio
+* Logged-in User has the ability to view their dashboard
+* Logged-in User can see how much they invested and their current buying power
+
+# 2. Stocks
+* Logged-in User has the ability to view stock details
+* Logged-in User has the ability buy stock
+* Logged-in User has the ability sell stock that they own
+
+# 3. Watchlist
+* Logged-In User has the ability to view all of their created Watchlists
+* Logged-In User has the ability to create a new Watchlist
+* Logged-In User has the ability to add stocks to their created Watchlist
+* Logged-In User can delete stocks from the Watchlist
+* Logged-In User can delete the Watchlist
+
+# 4. Search
+* Logged-In User has the ability to search for stocks using company name or ticker
