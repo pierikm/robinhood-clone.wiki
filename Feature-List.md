@@ -25,4 +25,4 @@
 # 5. Bank Accounts
 * Logged-In User has the ability to link/create a new Bank Account
 * Logged-In User has the ability to delete their created Bank Accounts
-* Logged-In User has the ability to edit the name of the Bank Account that they created 
+* Logged-In User has the ability to edit the Bank Account that they created 
