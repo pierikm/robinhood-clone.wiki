@@ -24,6 +24,7 @@ Database Schema
 |    count    |    int    |        not null       |
 |  createdAt  | timestamp |        not null       |
 |  updatedAt  | timestamp |        not null       |
+* `user_id` references `Users.id`
 
 # Watchlists
 | column name |  datatype |        details        |
@@ -33,6 +34,7 @@ Database Schema
 |     name    |  varchar  |    not null, unique   |
 |  createdAt  | timestamp |        not null       |
 |  updatedAt  | timestamp |        not null       |
+* `user_id` references `Users.id`
 
 # Watchlists_Stocks
 |  column name |  datatype |        details        |
@@ -43,6 +45,7 @@ Database Schema
 |    symbol    |  varchar  |    not null, unique   |
 |   createdAt  | timestamp |        not null       |
 |   updatedAt  | timestamp |        not null       |
+* `watchlist_id` references `Watchlists.id`
 
 # Banks
 | column name |  datatype |        details        |
@@ -63,3 +66,5 @@ Database Schema
 | account_number |  varchar  |    not null, unique   |
 |    createdAt   | timestamp |        not null       |
 |    updatedAt   | timestamp |        not null       |
+* `user_id` references `Users.id`
+* `bank_id` references `Banks.id`
