@@ -108,25 +108,25 @@
 ### Create a Linked Account
 
 * As a logged in user I want to be able to link a bank account to my profile to pull funds from
-  * On my profile page
+  * Anywhere I can add funds
     * So that I can pull money from my bank account
 
 ### View Linked Account
 
 * As a logged in user I want to be able to see the linked accounts and their nicknames I associated with them
-  * On my profile page
+  * On "/accounts" page
     * So that I can see what linked accounts I have connected to my account
 
 ### Edit Linked Account
 
 * As a logged in user I want to be able to edit the names of the linked accounts I have added to my account
-  * When I'm on my profile page
+  * On "/accounts" page
     * In case I make a mistake in creation or just want to change the name
 
 ### Delete Linked Account
 
 * As a logged in user I want to be able to delete a linked account from my account
-  * When I'm on my profile page
+  * On "/accounts" page
     * So that I can clear out accounts I no longer use or don't want on my profile anymore
 
 
