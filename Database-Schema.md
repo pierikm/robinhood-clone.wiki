@@ -1,6 +1,6 @@
 Database Schema
 
-![Tables](https://i.ibb.co/HnGGRyZ/robinhood-clone-schema.png)
+![Tables](https://i.ibb.co/KWnqPbM/python-project-db-schema-2.png)
 
 # Users
 |   column name   |  datatype |        details        |
