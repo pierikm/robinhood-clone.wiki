@@ -103,29 +103,29 @@
   * Anywhere the navbar is visible
     * So that I can easily find a stock I am looking to buy/sell or add/remove from watchlist
 
-## Bank Accounts
+## Linked Accounts
 
-### Create a Bank Account
+### Create a Linked Account
 
-* As a logged in user I want to be able to add a bank account to my profile to pull funds from
+* As a logged in user I want to be able to link a bank account to my profile to pull funds from
   * On my profile page
     * So that I can pull money from my bank account
 
-### View Bank Account
+### View Linked Account
 
-* As a logged in user I want to be able to see the bank accounts and their nicknames I associated with them
+* As a logged in user I want to be able to see the linked accounts and their nicknames I associated with them
   * On my profile page
-    * So that I can see what bank accounts I have connected to my account
+    * So that I can see what linked accounts I have connected to my account
 
-### Edit Bank Account
+### Edit Linked Account
 
-* As a logged in user I want to be able to edit the names of the bank accounts I have added to my account
+* As a logged in user I want to be able to edit the names of the linked accounts I have added to my account
   * When I'm on my profile page
     * In case I make a mistake in creation or just want to change the name
 
-### Delete Bank Account
+### Delete Linked Account
 
-* As a logged in user I want to be able to delete a bank account from my account
+* As a logged in user I want to be able to delete a linked account from my account
   * When I'm on my profile page
     * So that I can clear out accounts I no longer use or don't want on my profile anymore
 
