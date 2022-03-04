@@ -36,7 +36,7 @@ Database Schema
 |  updatedAt  | timestamp |        not null       |
 * `user_id` references `Users.id`
 
-# Watchlists_Stocks
+# Watchlist_Stocks
 |  column name |  datatype |        details        |
 |:------------:|:---------:|:---------------------:|
 |      id      |    int    | not null, primary key |
