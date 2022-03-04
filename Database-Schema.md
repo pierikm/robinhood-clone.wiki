@@ -66,5 +66,6 @@ Database Schema
 | account_number |  varchar  |    not null, unique   |
 |    createdAt   | timestamp |        not null       |
 |    updatedAt   | timestamp |        not null       |
+* Join table for Users and Banks
 * `user_id` references `Users.id`
 * `bank_id` references `Banks.id`
