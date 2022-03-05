@@ -31,7 +31,7 @@ Database Schema
 |:-----------:|:---------:|:---------------------:|
 |      id     |    int    | not null, primary key |
 |   user_id   |    int    | not null, foreign key |
-|     name    |  varchar  |    not null, unique   |
+|     name    |  varchar  |    not null           |
 |  createdAt  | timestamp |        not null       |
 |  updatedAt  | timestamp |        not null       |
 * `user_id` references `Users.id`
@@ -62,7 +62,7 @@ Database Schema
 |       id       |    int    | not null, primary key |
 |     user_id    |    int    | not null, foreign key |
 |     bank_id    |    int    | not null, foreign key |
-|      name      |  varchar  |    not null, unique   |
+|      name      |  varchar  |    not null           |
 | account_number |  varchar  |    not null, unique   |
 |    createdAt   | timestamp |        not null       |
 |    updatedAt   | timestamp |        not null       |
