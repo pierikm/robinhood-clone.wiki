@@ -42,7 +42,7 @@ Database Schema
 |      id      |    int    | not null, primary key |
 | watchlist_id |    int    | not null, foreign key |
 |     name     |  varchar  |    not null           |
-|    symbol    |  varchar  |    not null, unique   |
+|    symbol    |  varchar  |    not null           |
 |   createdAt  | timestamp |        not null       |
 |   updatedAt  | timestamp |        not null       |
 * `watchlist_id` references `Watchlists.id`
