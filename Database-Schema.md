@@ -19,8 +19,8 @@ Database Schema
 |:-----------:|:---------:|:---------------------:|
 |      id     |    int    | not null, primary key |
 |   user_id   |    int    | not null, foreign key |
-|     name    |  varchar  |    not null, unique   |
-|    symbol   |  varchar  |    not null, unique   |
+|     name    |  varchar  |        not null       |
+|    symbol   |  varchar  |        not null       |
 |    count    |    int    |        not null       |
 |  createdAt  | timestamp |        not null       |
 |  updatedAt  | timestamp |        not null       |
