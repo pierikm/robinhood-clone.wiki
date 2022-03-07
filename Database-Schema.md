@@ -1,6 +1,6 @@
 Database Schema
 
-![Tables](https://i.ibb.co/KWnqPbM/python-project-db-schema-2.png)
+![Tables](https://i.ibb.co/tMqVdty/python-project-db-schema-3.png)
 
 # Users
 |   column name   |  datatype |        details        |
