@@ -20,7 +20,7 @@
 * Logged-In User can delete the Watchlist
 
 # 4. Search
-* Logged-In User has the ability to search for stocks using company name or ticker
+* Logged-In User has the ability to search for stocks using its symbol
 
 # 5. Bank Accounts
 * Logged-In User has the ability to link/create a new Bank Account
