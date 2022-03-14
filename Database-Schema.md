@@ -19,7 +19,6 @@ Database Schema
 |:-----------:|:---------:|:---------------------:|
 |      id     |    int    | not null, primary key |
 |   user_id   |    int    | not null, foreign key |
-|     name    |  varchar  |        not null       |
 |    symbol   |  varchar  |        not null       |
 |    count    |    int    |        not null       |
 |  createdAt  | timestamp |        not null       |
@@ -41,7 +40,6 @@ Database Schema
 |:------------:|:---------:|:---------------------:|
 |      id      |    int    | not null, primary key |
 | watchlist_id |    int    | not null, foreign key |
-|     name     |  varchar  |    not null           |
 |    symbol    |  varchar  |    not null           |
 |   createdAt  | timestamp |        not null       |
 |   updatedAt  | timestamp |        not null       |
@@ -56,7 +54,7 @@ Database Schema
 |  createdAt  | timestamp |        not null       |
 |  updatedAt  | timestamp |        not null       |
 
-# Linked_Accounts
+# Bank_Accounts
 |   column name  |  datatype |        details        |
 |:--------------:|:---------:|:---------------------:|
 |       id       |    int    | not null, primary key |
