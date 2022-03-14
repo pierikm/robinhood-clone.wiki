@@ -33,7 +33,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the log in page.
       * So that I can easily log out to keep my information secure.
 
 ## Dashboard + Portfolio
@@ -55,7 +55,7 @@
 ### Create Watchlist
 
 * As a logged in user, I want to be able to create a new watchlist.
-  * When I'm on the `/new_watchlist` page:
+  * When I'm on the `/` page:
     * I can name and submit a new watchlist.
       * So that I can organize and see the stocks I'm interested in.
 
@@ -72,7 +72,7 @@
 ### Updating Watchlist
 
 * As a logged in user, I want to be able to edit a Watchlist's name by clicking an Edit button associated with the watchlist on the watchlist page.
-  * When I'm on the `/watchlists/:id` page:
+  * When I'm on the `/` page:
     * I can click "Edit" to change the name of the watchlist.
       * So that I can fix any errors I make creating my watchlist.
 
@@ -103,30 +103,30 @@
   * Anywhere the navbar is visible
     * So that I can easily find a stock I am looking to buy/sell or add/remove from watchlist
 
-## Linked Accounts
+## Bank Accounts
 
-### Create a Linked Account
+### Create a Bank Account
 
 * As a logged in user I want to be able to link a bank account to my profile to pull funds from
   * Anywhere I can add funds
     * So that I can pull money from my bank account
 
-### View Linked Account
+### View Bank Account
 
-* As a logged in user I want to be able to see the linked accounts and their nicknames I associated with them
-  * On "/accounts" page
-    * So that I can see what linked accounts I have connected to my account
+* As a logged in user I want to be able to see the bank accounts and their nicknames I associated with them
+  * On "/add-funds" page
+    * So that I can see what bank accounts I have connected to my account
 
-### Edit Linked Account
+### Edit Bank Account
 
-* As a logged in user I want to be able to edit the names of the linked accounts I have added to my account
-  * On "/accounts" page
+* As a logged in user I want to be able to edit the names of the bank accounts I have added to my account
+  * On "/add-funds" page
     * In case I make a mistake in creation or just want to change the name
 
-### Delete Linked Account
+### Delete Bank Account
 
-* As a logged in user I want to be able to delete a linked account from my account
-  * On "/accounts" page
+* As a logged in user I want to be able to delete a bank account from my account
+  * On "/add-funds" page
     * So that I can clear out accounts I no longer use or don't want on my profile anymore
 
 
